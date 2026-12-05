@@ -4,7 +4,7 @@ Undergraduate researcher at **Guangdong University of Finance** (Guangzhou, Chin
 
 #### 📄 Research & Preprints
 - **Q-MALR** — [*From Non-Amplifying 4-Bit Plateaus to Sub-4-Bit Cliffs: Quantization, Cross-Lingual Tool Mismatch, and Contract-Scoped Adaptation*](https://doi.org/10.5281/zenodo.24839701)  
-  Zenodo Concept DOI: `10.5281/zenodo.24839701` (`v1.0.0` live; `v2.1` cleanroom manuscript under *Elsevier Neurocomputing* submission) · Companion Repo: [`XinOrigin/Q-MALR`](https://github.com/XinOrigin/Q-MALR)
+  Zenodo Concept DOI: `10.5281/zenodo.24839701` · Live `v2.0.0` (`10.5281/zenodo.24874159`, *Elsevier Neurocomputing* under submission) · Companion Repo: [`XinOrigin/Q-MALR`](https://github.com/XinOrigin/Q-MALR)
 - **Pre-Registered Empirical Pilots (`2026-12-05`)**:
   - **C10-v3**: LLM ORM N+1 Silent Semantic Drift in Django 5 & SQLAlchemy 2.0 (26 frozen Day-1 tasks; expanding to 120 real repos)
   - **C07-v3**: Quantized Reranker Continuous Error Heterogeneity (`W4-RTN` / `W4-NF4` / `W4-GPTQ` negation & logical-operator fragility)
