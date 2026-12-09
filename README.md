@@ -1,25 +1,25 @@
 ### Hi, I'm Xinyuan He (贺鑫源) 👋
 
-Undergraduate researcher at **Guangdong University of Finance** (Guangzhou, China), focusing on **LLM quantization reliability, coding-agent semantic safety, and open-source AI4S tooling**.
+Systems & ML researcher focusing on **open-source AI coding-agent infrastructure**, **coding-agent semantic safety**, **LLM quantization reliability**, and **AI4S tooling**.
+
+#### ⚙️ Open-Source Systems — [`agentic-os-org/ANOLISA`](https://github.com/agentic-os-org/ANOLISA)
+Active contributor to **ANOLISA** (Apache-2.0, vendor-neutral OS software stack for Codex, Claude Code, and AI coding agents — spanning eBPF observability, Cedar policy sandboxing, SkillFS, and token compaction):
+
+| Subsystem | Representative Merged PRs | Engineering Focus |
+| :--- | :--- | :--- |
+| **Security & Policy (`sec-core`, `sight`)** | [`#11530`](https://github.com/agentic-os-org/ANOLISA/pull/11530), [`#11517`](https://github.com/agentic-os-org/ANOLISA/pull/11517), [`#11479`](https://github.com/agentic-os-org/ANOLISA/pull/11479) | Direct Cedar entity UID construction, symlink containment in skill scanner, security verdict hardening |
+| **Observability & Concurrency (`AgentSight`)** | [`#11784`](https://github.com/agentic-os-org/ANOLISA/pull/11784), [`#11738`](https://github.com/agentic-os-org/ANOLISA/pull/11738), [`#11730`](https://github.com/agentic-os-org/ANOLISA/pull/11730) | Metric socket race & stat parsing, stale agent health cleanup, containment dialog state integrity |
+| **Agent Tooling & Reliability (`tokenless`, `skillfs`, `benchmark`)** | [`#11574`](https://github.com/agentic-os-org/ANOLISA/pull/11574), [`#10553`](https://github.com/agentic-os-org/ANOLISA/pull/10553), [`#11872`](https://github.com/agentic-os-org/ANOLISA/pull/11872), [`#11166`](https://github.com/agentic-os-org/ANOLISA/pull/11166) | Vitest/Playwright output compaction, atomic OpenClaw config writes, mountpoint symlink resolution |
+
+> Full contribution log (`80+` merged PRs across `sight`, `skillfs`, `ckpt`, `tokenless`, `sec-core`, `aw`, `benchmark`): [View merged PRs on `agentic-os-org/ANOLISA`](https://github.com/agentic-os-org/ANOLISA/pulls?q=is%3Apr+author%3AXinOrigin+is%3Amerged)
 
 #### 📄 Research & Preprints
 - **Q-MALR** — [*From Non-Amplifying 4-Bit Plateaus to Sub-4-Bit Cliffs: Quantization, Cross-Lingual Tool Mismatch, and Contract-Scoped Adaptation*](https://doi.org/10.5281/zenodo.24839701)  
   Zenodo Concept DOI: `10.5281/zenodo.24839701` · Live `v2.0.0` (`10.5281/zenodo.24874159`, *Elsevier Neurocomputing* under submission) · Companion Repo: [`XinOrigin/Q-MALR`](https://github.com/XinOrigin/Q-MALR)
-- **Pre-Registered Empirical Pilots (`2026-12-05`)**:
-  - **C10-v3**: LLM ORM N+1 Silent Semantic Drift in Django 5 & SQLAlchemy 2.0 (26 frozen Day-1 tasks; expanding to 120 real repos)
-  - **C07-v3**: Quantized Reranker Continuous Error Heterogeneity (`W4-RTN` / `W4-NF4` / `W4-GPTQ` negation & logical-operator fragility)
+- **C10-v3 (Active Empirical Study)** — *LLM ORM N+1 Silent Semantic Drift in Django 5 & SQLAlchemy 2.0*: PostgreSQL 16 deterministic hydration-boundary oracle and `CEGIS-ORM` counterexample-guided repair evaluation.
 
-#### 🧬 AI4S Open Source — NeurIPS 2026 Virtual Embryo Challenge (7 Original Repos)
-- [`vec-preflight-cn`](https://github.com/XinOrigin/vec-preflight-cn) — Pre-submission `.h5ad` validator & offline official skill scorer
-- [`vec-baseline-bench-cn`](https://github.com/XinOrigin/vec-baseline-bench-cn) — CPU-only starter baselines & leakage-free `veckit` benchmark harness
-- [`vec-metric-lens-cn`](https://github.com/XinOrigin/vec-metric-lens-cn) — Bilingual metric attribution, LOGO diagnostics & 95% bootstrap CIs
-- [`vec-spatial-qc-cn`](https://github.com/XinOrigin/vec-spatial-qc-cn) — 3D spatial morphology, neighborhood density & voxel occupancy QC
-- [`vec-gene-panel-cn`](https://github.com/XinOrigin/vec-gene-panel-cn) — Gene-panel audit & alignment CLI (`T1` 32,285 / `T2–T3` 500 genes)
-- [`vec-t123-notebooks-cn`](https://github.com/XinOrigin/vec-t123-notebooks-cn) — Executed bilingual Jupyter/Colab walkthroughs for Tasks 1–3
-- [`vec-official-docs-zh`](https://github.com/XinOrigin/vec-official-docs-zh) — Structured Chinese guide, 30+ term glossary & 9-leaderboard Python reference
-
-#### 🛠️ Systems & Developer Tooling
-- [`moon-warc`](https://github.com/XinOrigin/moon-warc) — Pure-MoonBit ISO 28500 WARC 1.0/1.1 & `.warc.gz` streaming codec, SHA-1/256 verifier & SURT/CDXJ indexer
-- [`codex-deep-research`](https://github.com/XinOrigin/codex-deep-research) — Model-agnostic, evidence-first Deep Research Skill for Codex
+#### 🛠️ Independent Tooling & AI4S Open Source
+- **Systems & Agent Tooling**: [`moon-cel`](https://github.com/XinOrigin/moon-cel) (pure-MoonBit Google CEL engine) · [`moon-warc`](https://github.com/XinOrigin/moon-warc) (ISO 28500 WARC 1.0/1.1 streaming codec & CDXJ indexer) · [`codex-deep-research`](https://github.com/XinOrigin/codex-deep-research) (evidence-first Deep Research Skill for Codex)
+- **NeurIPS 2026 Virtual Embryo Challenge (7 Repos)**: [`vec-preflight-cn`](https://github.com/XinOrigin/vec-preflight-cn) · [`vec-baseline-bench-cn`](https://github.com/XinOrigin/vec-baseline-bench-cn) · [`vec-metric-lens-cn`](https://github.com/XinOrigin/vec-metric-lens-cn) · [`vec-spatial-qc-cn`](https://github.com/XinOrigin/vec-spatial-qc-cn) · [`vec-gene-panel-cn`](https://github.com/XinOrigin/vec-gene-panel-cn) · [`vec-t123-notebooks-cn`](https://github.com/XinOrigin/vec-t123-notebooks-cn) · [`vec-official-docs-zh`](https://github.com/XinOrigin/vec-official-docs-zh)
 
 📫 **Academic Email:** `251735126@m.gduf.edu.cn` · **Dev Email:** `xinorigin.dev@gmail.com`
